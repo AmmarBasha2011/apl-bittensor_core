@@ -1,0 +1,20 @@
+{
+  "name": "bittensor_core",
+  "package": "bittensor-core",
+  "version": "1.0.0",
+  "title": "مكتبة bittensor_core — مكتبة bittensor_core للغة APL للغة APL",
+  "description": "مكتبة bittensor_core للغة APL. كلمات عربية للغة APL تلف حزمة bittensor_core.",
+  "entry": "bittensor_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bittensor-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bittensor_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bittensor_core"
+}
